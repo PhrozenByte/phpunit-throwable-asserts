@@ -1,0 +1,8 @@
+{
+    "license": "MIT",
+    "require": {
+        "vimeo/psalm": "^6.24",
+        "psalm/plugin-phpunit": "^0.19.7",
+        "psalm/plugin-mockery": "^1.2"
+    }
+}
